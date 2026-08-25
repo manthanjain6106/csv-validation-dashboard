@@ -1,0 +1,21 @@
+name,email,phone,company,city
+Sophia Turner,sophia.turner@acme.com,+1-555-0101,Acme Corporation,New York
+Liam Henderson,liam.h@techvision.io,+44 20 7946 0912,TechVision Global,London
+,no.name@enterprise.org,+1-555-0103,Enterprise Systems,Chicago
+Marcus Vance,marcus.vance@,+1-555-0104,Vance Logistics,Dallas
+Emma Watson,emma.watson@synapse.ai,+1 (555) 010-5555,Synapse AI,San Francisco
+Sophia Duplicate,SOPHIA.TURNER@ACME.COM,+1-555-0106,Acme Corporation,New York
+David Miller,david.m@apex.net,123,Apex Innovations,Boston
+Olivia Brown,olivia.b@creative.co,+1-555-0108,,Austin
+,bad-email,abc,Starlight Media,Seattle
+Noah Jenkins,noah.j@summitpartners.com,+1-555-0110,Summit Partners,Denver
+Isabella Garcia,@novasolutions.com,+1-555-0111,Nova Solutions,Miami
+Emma Clone,emma.watson@synapse.ai,+1-555-0112,Synapse AI,San Francisco
+Ethan Clark,ethan.c@vanguard.io,hello-phone,Vanguard Dynamics,Atlanta
+Ava Martinez,ava.m@horizontech.com,+91 9876543210,Horizon Technologies,Bengaluru
+Lucas Wright,lucas.w@quantum.org,+1-555-0115,,Philadelphia
+,charlotte.r@example.com,+1-555-0116,,Phoenix
+Mason Scott,mason.scott@solaris.dev,+49 30 123456,Solaris Systems,Berlin
+Harper Adams,harpernotanemail,+1-555-0118,Adams & Co,San Diego
+Evelyn Hall,evelyn.h@bluepeak.com,+1-555-0119,BluePeak Financial,Charlotte
+Alexander King,alex.king@pinnacle.com,+1-555-0120,Pinnacle Global,Toronto
